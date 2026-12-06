@@ -1,0 +1,8405 @@
+{
+ "source": "Health camp MIS",
+ "records": [
+  {
+   "emp_ref": "UP-01801",
+   "unit": "CISF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01802",
+   "unit": "CISF",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 162.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 130,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01803",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 140.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01804",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01805",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01806",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 119.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01807",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 122.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01808",
+   "unit": "CISF",
+   "designation": "DSP & above",
+   "duty": "Traffic",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 140.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01809",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 164.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01810",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01811",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Training/Others",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 122.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01812",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01813",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01814",
+   "unit": "CISF",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01815",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 136.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01816",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 167.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01817",
+   "unit": "BSF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 23,
+   "height_weight": {
+    "wt_lb": 153.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01818",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 192.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01819",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 139.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01820",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Training/Others",
+   "age_yrs": 59,
+   "height_weight": {
+    "wt_lb": 187.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01821",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01822",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 140.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01823",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 156.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01824",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 128,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01825",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01826",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 152.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01827",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 134.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01828",
+   "unit": "CISF",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 122.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01829",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 172.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01830",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01831",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 152.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01832",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 54,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01833",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 120.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01834",
+   "unit": "ITBP/SSB",
+   "designation": "DSP & above",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01835",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01836",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 126.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01837",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 161.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01838",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01839",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Traffic",
+   "age_yrs": 52,
+   "height_weight": {
+    "wt_lb": 182.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 130,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01840",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 174.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01841",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01842",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01843",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01844",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 186.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 128,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01845",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 114.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 91,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01846",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Training/Others",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 122.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01847",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 109.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01848",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 127.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01849",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 152.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01850",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01851",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 205.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01852",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 135.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01853",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01854",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 135.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01855",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 53,
+   "height_weight": {
+    "wt_lb": 159.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01856",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 163.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01857",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 186.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01858",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 127.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01859",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01860",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 130,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01861",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01862",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01863",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01864",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01865",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01866",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01867",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 138.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01868",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01869",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01870",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01871",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01872",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 58,
+   "height_weight": {
+    "wt_lb": 161.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01873",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 53,
+   "height_weight": {
+    "wt_lb": 184.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01874",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 126.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01875",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01876",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 180.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01877",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01878",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 123.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01879",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01880",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 159.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01881",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 149.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01882",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 138.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01883",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01884",
+   "unit": "CISF",
+   "designation": "DSP & above",
+   "duty": "Traffic",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 140.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01885",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 159.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01886",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 137.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01887",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 155.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01888",
+   "unit": "ITBP/SSB",
+   "designation": "DSP & above",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 131.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01889",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 179.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01890",
+   "unit": "ITBP/SSB",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01891",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01892",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01893",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01894",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 125.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 136,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01895",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 191.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01896",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01897",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01898",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 152.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 93,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01899",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 178.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01900",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 26,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01901",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 185.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01902",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01903",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 174.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01904",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 170.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01905",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01906",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 176.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01907",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 149.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01908",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01909",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 127.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01910",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 126.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01911",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 178.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01912",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Training/Others",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01913",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 53,
+   "height_weight": {
+    "wt_lb": 161.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01914",
+   "unit": "ITBP/SSB",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01915",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 159.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01916",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 138.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01917",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 25,
+   "height_weight": {
+    "wt_lb": 134.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01918",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 156.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01919",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 167.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01920",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01921",
+   "unit": "CISF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 161.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01922",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 171.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01923",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 161.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01924",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01925",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 157.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01926",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01927",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 135.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01928",
+   "unit": "CISF",
+   "designation": "Inspector",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 100,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01929",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 114.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01930",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 124.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01931",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Training/Others",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01932",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 121.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01933",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 176.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01934",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Training/Others",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 91,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01935",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01936",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01937",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 122.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01938",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 123.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01939",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 152.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01940",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 26,
+   "height_weight": {
+    "wt_lb": 136.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01941",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 127.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01942",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01943",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 124.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01944",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 127.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01945",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01946",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 157.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01947",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01948",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 129.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01949",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 174.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01950",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01951",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 159.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01952",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01953",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 26,
+   "height_weight": {
+    "wt_lb": 136.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01954",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01955",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 141,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01956",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 157.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01957",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 167.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01958",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Traffic",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 163.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01959",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 159.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01960",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 130.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 92,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01961",
+   "unit": "ITBP/SSB",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 112.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 132,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01962",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01963",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01964",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 182.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01965",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01966",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01967",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01968",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 56,
+   "height_weight": {
+    "wt_lb": 142.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01969",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01970",
+   "unit": "ITBP/SSB",
+   "designation": "DSP & above",
+   "duty": "Traffic",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01971",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 164.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01972",
+   "unit": "CISF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 163.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01973",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 160.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01974",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 128,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01975",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01976",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 178.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01977",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01978",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 144.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 130,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01979",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 155.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01980",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01981",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 177.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01982",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 142.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01983",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 56,
+   "height_weight": {
+    "wt_lb": 163.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01984",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 170.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01985",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 124.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01986",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01987",
+   "unit": "CRPF",
+   "designation": "DSP & above",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 185.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01988",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 25,
+   "height_weight": {
+    "wt_lb": 129.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01989",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01990",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-01991",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01992",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 126.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01993",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01994",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 161.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01995",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01996",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 54,
+   "height_weight": {
+    "wt_lb": 183.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 128,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01997",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01998",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-01999",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 146.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02000",
+   "unit": "ITBP/SSB",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 131.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02001",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Training/Others",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 144.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02002",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 163.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02003",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 178.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02004",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 161.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02005",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 140.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02006",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02007",
+   "unit": "CRPF",
+   "designation": "DSP & above",
+   "duty": "Office/Admin",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 177.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 136,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02008",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 172.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02009",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 159.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02010",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02011",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 25,
+   "height_weight": {
+    "wt_lb": 189.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02012",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 119.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02013",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 59,
+   "height_weight": {
+    "wt_lb": 174.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 141,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02014",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 22,
+   "height_weight": {
+    "wt_lb": 112.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 92,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02015",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02016",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 155.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02017",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02018",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02019",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02020",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 176.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02021",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02022",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02023",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 162.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02024",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02025",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02026",
+   "unit": "CISF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 163.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02027",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02028",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02029",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 157.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02030",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 187.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02031",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 155.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02032",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 164.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02033",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 26,
+   "height_weight": {
+    "wt_lb": 156.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02034",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 120.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02035",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02036",
+   "unit": "CISF",
+   "designation": "SI/ASI",
+   "duty": "Training/Others",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 192.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 128,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02037",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 198.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02038",
+   "unit": "ITBP/SSB",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 170.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": true,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02039",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 138.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02040",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 186.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02041",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02042",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 134.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02043",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 108.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02044",
+   "unit": "CISF",
+   "designation": "Inspector",
+   "duty": "Training/Others",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 191.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02045",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02046",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 185.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02047",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 25,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02048",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02049",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02050",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 137.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02051",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 149.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02052",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02053",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 140.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02054",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 177.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02055",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 171.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02056",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02057",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 55,
+   "height_weight": {
+    "wt_lb": 140.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02058",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 168.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02059",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02060",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 170.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 128,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02061",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02062",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 105.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02063",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02064",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 159.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02065",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02066",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 137,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02067",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 152.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02068",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02069",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 161.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02070",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02071",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 190.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02072",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 123.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02073",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 160.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02074",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 121.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02075",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02076",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 55,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02077",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 133,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02078",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02079",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 57,
+   "height_weight": {
+    "wt_lb": 172.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 135,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02080",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02081",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 136.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02082",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 129.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02083",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02084",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Training/Others",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02085",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02086",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Training/Others",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 174.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 128,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02087",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 123.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02088",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02089",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02090",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 160.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02091",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02092",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02093",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 178.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": true,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02094",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02095",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 135.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02096",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02097",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02098",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02099",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02100",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02101",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02102",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 116.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02103",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 157.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02104",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 172.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02105",
+   "unit": "CISF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02106",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02107",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 122.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02108",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02109",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02110",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 138.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02111",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 129,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02112",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02113",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 172.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02114",
+   "unit": "ITBP/SSB",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02115",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 167.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02116",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 146.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02117",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02118",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 146.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02119",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02120",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 119.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02121",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 113.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02122",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02123",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 183.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02124",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 117.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02125",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02126",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02127",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02128",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 176.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02129",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02130",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02131",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02132",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02133",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 138.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02134",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 180.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02135",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 153.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02136",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 125.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02137",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02138",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 56,
+   "height_weight": {
+    "wt_lb": 168.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02139",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02140",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 160.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02141",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 54,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02142",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02143",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 108.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02144",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 182.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02145",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 159.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 133,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02146",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 127.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02147",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02148",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 156.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02149",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 25,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02150",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02151",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02152",
+   "unit": "BSF",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 168.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02153",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 52,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 142,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02154",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02155",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 219.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 134,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02156",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02157",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02158",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02159",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02160",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02161",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 119.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02162",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 161.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 132,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02163",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 176.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02164",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 137.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02165",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02166",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02167",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 138.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 139,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02168",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 162.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02169",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 123.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02170",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 51,
+   "height_weight": {
+    "wt_lb": 159.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02171",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02172",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 144.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02173",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 144.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02174",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 194.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02175",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 170.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02176",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 23,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02177",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 172.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02178",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 130.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02179",
+   "unit": "BSF",
+   "designation": "DSP & above",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 136.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02180",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 168.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02181",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 51,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 132,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02182",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 123.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02183",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 49,
+   "height_weight": {
+    "wt_lb": 142.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02184",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02185",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02186",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 51,
+   "height_weight": {
+    "wt_lb": 140.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02187",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02188",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 173.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02189",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02190",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 159.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02191",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 164.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02192",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 177.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 136,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02193",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 125.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02194",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 118.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02195",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Field/Law & Order",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 191.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02196",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 120.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02197",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Training/Others",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 164.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02198",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 26,
+   "height_weight": {
+    "wt_lb": 182.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02199",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 140.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02200",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 129.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02201",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 55,
+   "height_weight": {
+    "wt_lb": 204.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 148,
+   "chronic": true,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02202",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 176.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 130,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02203",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02204",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02205",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02206",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 116.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02207",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 54,
+   "height_weight": {
+    "wt_lb": 174.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 141,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02208",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02209",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 155.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02210",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 202.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02211",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 127.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02212",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 136.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02213",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02214",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02215",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02216",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02217",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02218",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 183.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02219",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 193.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02220",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 140.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02221",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 118.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02222",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02223",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 179.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02224",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 144,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02225",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 91,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02226",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Training/Others",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 129,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02227",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 164.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02228",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 23,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02229",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02230",
+   "unit": "CISF",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02231",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02232",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02233",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 201.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02234",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 163.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02235",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02236",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 160.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02237",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 130.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02238",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 23,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02239",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 114.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02240",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02241",
+   "unit": "CRPF",
+   "designation": "DSP & above",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 149.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 141,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02242",
+   "unit": "CRPF",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02243",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02244",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 144.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02245",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 138.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02246",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 122.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02247",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 137.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02248",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 22,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02249",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 123.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02250",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 133.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02251",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 157.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02252",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 166.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02253",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 55,
+   "height_weight": {
+    "wt_lb": 137.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02254",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 167.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02255",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 143.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02256",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 172.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02257",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02258",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 134.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02259",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02260",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02261",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 22,
+   "height_weight": {
+    "wt_lb": 147.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02262",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 26,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02263",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 120.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02264",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 159.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02265",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 152.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02266",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02267",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02268",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02269",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 176.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02270",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 120.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02271",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 171.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 91,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02272",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02273",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 133,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02274",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 165.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02275",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 161.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02276",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 180.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02277",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 132.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 100,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02278",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02279",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 129.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02280",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 206.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02281",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 108.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02282",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 107.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02283",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 203.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02284",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02285",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 153.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02286",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02287",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 118.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02288",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 130.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02289",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02290",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 176.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02291",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 155.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02292",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 129.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02293",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 122.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02294",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 178.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02295",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 129.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02296",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 127.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02297",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02298",
+   "unit": "State Police",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 153.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02299",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 112.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 90,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02300",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 135.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02301",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 141.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02302",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 149.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02303",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 152.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02304",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 59,
+   "height_weight": {
+    "wt_lb": 163.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 137,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02305",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 49,
+   "height_weight": {
+    "wt_lb": 161.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02306",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 161.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02307",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 52,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 133,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02308",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 124.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02309",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 151.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02310",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 138.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02311",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02312",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 167.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02313",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 178.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02314",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 168.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 122,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02315",
+   "unit": "CISF",
+   "designation": "SI/ASI",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02316",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 148.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02317",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 95,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02318",
+   "unit": "ITBP/SSB",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02319",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02320",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 162.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02321",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 148.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02322",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 124.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02323",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 31,
+   "height_weight": {
+    "wt_lb": 165.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02324",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 155.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02325",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02326",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 131.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02327",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 146.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 100,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02328",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Field/Law & Order",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 144.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02329",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 183.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02330",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 45,
+   "height_weight": {
+    "wt_lb": 138.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02331",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 104.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02332",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 162.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02333",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 171.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 118,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02334",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 155.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02335",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 182.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 138,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02336",
+   "unit": "BSF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 152.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02337",
+   "unit": "BSF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 145.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02338",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 131.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 124,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02339",
+   "unit": "BSF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 135,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02340",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 172.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02341",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 180.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 113,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02342",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 164.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02343",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 181.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02344",
+   "unit": "ITBP/SSB",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 106,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02345",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Office/Admin",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 110,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02346",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Training/Others",
+   "age_yrs": 23,
+   "height_weight": {
+    "wt_lb": 137.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02347",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 146.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 109,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02348",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Training/Others",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 172.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 131,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02349",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 176.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02350",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 149.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02351",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 48,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02352",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 116,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02353",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02354",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 114.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02355",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 132.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 126,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02356",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 29,
+   "height_weight": {
+    "wt_lb": 129.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02357",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02358",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 25,
+   "height_weight": {
+    "wt_lb": 127.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02359",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 47,
+   "height_weight": {
+    "wt_lb": 158.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 130,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02360",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 189.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02361",
+   "unit": "CISF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 51,
+   "height_weight": {
+    "wt_lb": 178.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 133,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02362",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 25,
+   "height_weight": {
+    "wt_lb": 116.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02363",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02364",
+   "unit": "State Police",
+   "designation": "DSP & above",
+   "duty": "Office/Admin",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 138.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02365",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 32,
+   "height_weight": {
+    "wt_lb": 135.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 120,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02366",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 124.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 111,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02367",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 138.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02368",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 26,
+   "height_weight": {
+    "wt_lb": 163.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02369",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 130.4,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02370",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 122.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 102,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02371",
+   "unit": "BSF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 170.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 115,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02372",
+   "unit": "BSF",
+   "designation": "SI/ASI",
+   "duty": "Traffic",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 125.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02373",
+   "unit": "BSF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 21,
+   "height_weight": {
+    "wt_lb": 154.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 103,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02374",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 43,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 127,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02375",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 41,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 99,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02376",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 33,
+   "height_weight": {
+    "wt_lb": 122.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02377",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 157.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02378",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 122.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 107,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02379",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 129.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 100,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02380",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 27,
+   "height_weight": {
+    "wt_lb": 107.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 94,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02381",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 24,
+   "height_weight": {
+    "wt_lb": 129.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 96,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02382",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 174.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 119,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02383",
+   "unit": "CRPF",
+   "designation": "Head Constable",
+   "duty": "Investigation/Cyber",
+   "age_yrs": 44,
+   "height_weight": {
+    "wt_lb": 150.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 98,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02384",
+   "unit": "BSF",
+   "designation": "Inspector",
+   "duty": "Traffic",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 111.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 112,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02385",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 156.5,
+    "ht_cm": 172
+   },
+   "bp_sys": 105,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02386",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Traffic",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 150.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02387",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 185.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 108,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02388",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 36,
+   "height_weight": {
+    "wt_lb": 140.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 91,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02389",
+   "unit": "CRPF",
+   "designation": "Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 37,
+   "height_weight": {
+    "wt_lb": 172.2,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02390",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Office/Admin",
+   "age_yrs": 39,
+   "height_weight": {
+    "wt_lb": 146.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 121,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02391",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 42,
+   "height_weight": {
+    "wt_lb": 135.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 101,
+   "chronic": false,
+   "counselled": "Y"
+  },
+  {
+   "emp_ref": "UP-02392",
+   "unit": "CRPF",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 46,
+   "height_weight": {
+    "wt_lb": 153.9,
+    "ht_cm": 172
+   },
+   "bp_sys": 123,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02393",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Border/Counter-insurgency",
+   "age_yrs": 34,
+   "height_weight": {
+    "wt_lb": 129.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 114,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02394",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 50,
+   "height_weight": {
+    "wt_lb": 157.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02395",
+   "unit": "State Police",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 28,
+   "height_weight": {
+    "wt_lb": 133.7,
+    "ht_cm": 172
+   },
+   "bp_sys": 104,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02396",
+   "unit": "CISF",
+   "designation": "Head Constable",
+   "duty": "Traffic",
+   "age_yrs": 30,
+   "height_weight": {
+    "wt_lb": 137.0,
+    "ht_cm": 172
+   },
+   "bp_sys": 125,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02397",
+   "unit": "State Police",
+   "designation": "SI/ASI",
+   "duty": "Field/Law & Order",
+   "age_yrs": 38,
+   "height_weight": {
+    "wt_lb": 144.8,
+    "ht_cm": 172
+   },
+   "bp_sys": 97,
+   "chronic": true,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02398",
+   "unit": "ITBP/SSB",
+   "designation": "Inspector",
+   "duty": "Training/Others",
+   "age_yrs": 40,
+   "height_weight": {
+    "wt_lb": 169.6,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02399",
+   "unit": "State Police",
+   "designation": "Head Constable",
+   "duty": "Office/Admin",
+   "age_yrs": 35,
+   "height_weight": {
+    "wt_lb": 144.1,
+    "ht_cm": 172
+   },
+   "bp_sys": 100,
+   "chronic": false,
+   "counselled": "N"
+  },
+  {
+   "emp_ref": "UP-02400",
+   "unit": "ITBP/SSB",
+   "designation": "Constable",
+   "duty": "Field/Law & Order",
+   "age_yrs": 57,
+   "height_weight": {
+    "wt_lb": 153.3,
+    "ht_cm": 172
+   },
+   "bp_sys": 117,
+   "chronic": false,
+   "counselled": "N"
+  }
+ ]
+}

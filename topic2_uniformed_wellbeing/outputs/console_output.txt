@@ -1,0 +1,285 @@
+
+==============================================================================
+0. PROBLEM FORMULATION
+==============================================================================
+Problem : Police and CAPF personnel face long hours, irregular sleep and trauma exposure.
+          We need to find which factors drive occupational stress, which groups are at highest
+          risk, and whether counselling support is reaching them.
+Universe: serving uniformed personnel (state police, CRPF/BSF/CISF/ITBP) in India.
+Sample  : 2,400 synthetic respondents (2,000 questionnaire-CSV rows + 600 health-camp JSON rows, 200 overlap); the 2,000 questionnaire respondents form the stress-analysis sample.
+H1: Mean stress (PSS-10 score) differs across posting types (one-way ANOVA).
+H2: Weekly duty hours are positively correlated with stress and negatively with sleep (Pearson).
+H3: The 10 PSS items collapse into a few latent factors (PCA).
+H4: Counselling use is NOT independent of posting type (Chi-square).
+
+==============================================================================
+2. LOADING CSV + JSON
+==============================================================================
+CSV shape: (2030, 27) | JSON shape: (600, 10)
+    resp_id         force       rank            posting gender   age  service_years  weekly_hours  sleep_hours   bmi  systolic_bp  pss1
+0  UP-00001  State Police     SI/ASI  Field/Law & Order   Male  42.0           22.0          58.2          7.1  22.1        105.0   3.0
+1  UP-00002          CISF  Constable       Office/Admin   Male  32.0           11.0          44.8          8.1  19.7        129.0   2.0
+2  UP-00003  State Police  Constable            Traffic   Male  24.0            0.0          52.3          8.1  23.0        109.0   4.0
+    emp_ref  unit designation          duty  age_yrs  bp_sys  chronic counselled  height_weight.wt_lb  height_weight.ht_cm
+0  UP-01801  CISF      SI/ASI  Office/Admin       46     110    False          N                154.6                  172
+1  UP-01802  CISF   Inspector       Traffic       43     130    False          N                162.4                  172
+
+==============================================================================
+2b. VERACITY AUDIT
+==============================================================================
+                   missing  missing_%
+sleep_hours            155       7.64
+bmi                    102       5.02
+systolic_bp            134       6.60
+pss4                    75       3.69
+pss7                    78       3.84
+work_life_balance      187       9.21
+coping                 361      17.78
+Duplicate rows: 30
+Implausible values: weekly_hours>96: 10 | BMI>45: 7 | systolic_bp>=250: 6
+Reverse-keyed PSS items (4,5,7,8) need recoding before totalling.
+
+==============================================================================
+3. SCHEMA INTEGRATION & CONFLICT RESOLUTION
+==============================================================================
+Overlapping respondents: 200
+Agreement on counselling flag: 100.0% | BP mean abs diff: 3.06 mmHg | BMI mean abs diff: 0.00
+Integrated: (2400, 27) | respondents from JSON only: 400
+Missing after integration (%):
+ gender               16.7
+service_years        16.7
+weekly_hours         16.7
+sleep_hours          23.0
+bmi                   3.8
+systolic_bp           4.7
+pss1                 16.7
+pss2                 16.7
+pss3                 16.7
+pss4                 19.8
+pss5                 16.7
+pss6                 16.7
+pss7                 19.9
+pss8                 16.7
+pss9                 16.7
+pss10                16.7
+pss_total            16.7
+burnout              16.7
+work_life_balance    24.4
+coping               31.3
+Clinical-only (JSON) respondents set aside: 400 | analysis sample (questionnaire respondents): 2000
+
+==============================================================================
+4. IMPUTATION BENCHMARK (sleep_hours)
+==============================================================================
+Mean          0.890
+Median        0.892
+kNN (k=7)     0.747
+Regression    0.666
+Best: Regression
+
+==============================================================================
+5. OUTLIER DETECTION
+==============================================================================
+    variable  Z>3  IQR fence  lower  upper
+weekly_hours   10         10   22.4   97.3
+         bmi    5         10   15.2   30.4
+ systolic_bp    7          8   84.0  140.0
+ sleep_hours    2          5    4.4    9.1
+Policy: weekly_hours > 97 (n=10) are keying errors -> capped at 96.
+
+==============================================================================
+5b. SMOOTHING BY BIN MEANS (burnout, 8 equal-depth bins)
+==============================================================================
+variance 45.82 -> 44.22
+
+==============================================================================
+6. REDUNDANCY ANALYSIS
+==============================================================================
+                   weekly_hours  sleep_hours  pss_total  burnout  work_life_balance   bmi  systolic_bp   age  service_years
+weekly_hours               1.00        -0.62       0.79     0.75              -0.53  0.01        -0.03  0.01           0.02
+sleep_hours               -0.62         1.00      -0.67    -0.60               0.35  0.00         0.00  0.01           0.01
+pss_total                  0.79        -0.67       1.00     0.89              -0.42  0.03        -0.01  0.01           0.01
+burnout                    0.75        -0.60       0.89     1.00              -0.40  0.02        -0.01  0.02           0.03
+work_life_balance         -0.53         0.35      -0.42    -0.40               1.00 -0.01         0.00  0.01           0.01
+bmi                        0.01         0.00       0.03     0.02              -0.01  1.00         0.36  0.28           0.27
+systolic_bp               -0.03         0.00      -0.01    -0.01               0.00  0.36         1.00  0.45           0.44
+age                        0.01         0.01       0.01     0.02               0.01  0.28         0.45  1.00           0.97
+service_years              0.02         0.01       0.01     0.03               0.01  0.27         0.44  0.97           1.00
+H2  hours vs stress r=0.788 (p=0.0e+00); hours vs sleep r=-0.621 (p=2.1e-213)
+Redundancy: age vs service_years r=0.967 -> drop service_years from models (|r|>0.9).
+uses_counselling             0   1
+posting                           
+Border/Counter-insurgency  341  43
+Field/Law & Order          506  66
+Investigation/Cyber        163   7
+Office/Admin               375  33
+Traffic                    273  22
+Training/Others            160  11
+H4  Chi-square posting x counselling: chi2=14.2, dof=5, p=1.44e-02, Cramer's V=0.084
+Overall counselling uptake: 9.1%
+
+==============================================================================
+7. ONE-WAY ANOVA
+==============================================================================
+H1  PSS ~ posting : F=382.45, p=5.67e-288, eta^2=0.490
+                           count   mean   std
+posting                                      
+Training/Others              171  12.48  6.73
+Office/Admin                 408  13.24  7.30
+Investigation/Cyber          170  20.96  7.68
+Traffic                      295  23.72  7.28
+Field/Law & Order            572  26.50  7.41
+Border/Counter-insurgency    384  31.99  6.14
+PSS ~ force       : F=1.38, p=0.239 (not significant => stress is driven by posting, not parent force)
+Welch t-test Border vs Office: t=39.19, p=1.6e-186
+
+==============================================================================
+8. LEAKAGE-FREE PIPELINES (target: high stress = PSS-10 >= 27 (standard 'high perceived stress' band))
+==============================================================================
+High-stress prevalence: 38.6%
+Excluded as LEAKY: pss1-10, pss_total, burnout (burnout is itself derived from stress).
+              model  roc_auc    f1  recall  precision
+Logistic Regression    0.908 0.777   0.840      0.724
+      Random Forest    0.904 0.773   0.799      0.750
+Top importances:
+ n__weekly_hours            0.297
+n__sleep_hours             0.184
+n__bmi                     0.069
+n__systolic_bp             0.065
+n__age                     0.058
+c__posting_Office/Admin    0.051
+
+==============================================================================
+9a. PCA on the 10 PSS items (re-coded)
+==============================================================================
+EVR: [0.673 0.041 0.04  0.038 0.037] | cumulative PC1-2: 71.3%
+Kaiser criterion (eigenvalue>1): 1 component(s)
+Loadings:
+          PC1   PC2
+pss1    0.83  0.01
+pss2    0.82 -0.02
+pss3    0.81  0.43
+pss4_r  0.83  0.02
+pss5_r  0.83 -0.08
+pss6    0.82 -0.16
+pss7_r  0.82  0.18
+pss8_r  0.81  0.05
+pss9    0.81 -0.39
+pss10   0.82 -0.03
+PC1 composite vs PSS total r = 1.000 -> 10 items reduced to 1 index.
+
+==============================================================================
+9b. HAAR WAVELET on weekly-hours profile (mean hours by service-year, 0-31)
+==============================================================================
+32 values -> 8 coefficients; RMSE = 0.91 hrs; energy kept 99.98%
+
+==============================================================================
+9c. NUMEROSITY REDUCTION
+==============================================================================
+Parametric: PSS = 17.53 + 0.464*hours + -3.347*sleep (R2=0.674) -> 3 params replace 2000 values
+           n  hours  sleep    pss  burnout  counselling                top_posting
+cluster                                                                           
+0        535  74.14   5.94  33.67    27.99         0.15  Border/Counter-insurgency
+3        541  59.87   6.73  23.07    20.84         0.09          Field/Law & Order
+2        433  59.51   6.75  22.97    20.87         0.07          Field/Law & Order
+1        491  44.92   7.61  10.38    12.63         0.05               Office/Admin
+Highest-risk cluster id: 0
+Stratified sample (posting x force, 20%): 401 rows | mean PSS population 22.77 vs sample 22.74
+
+==============================================================================
+10. NORMALISATION (weekly_hours)
+==============================================================================
+     min-max  z-score  robust  decimal(10^2)
+min    0.000   -1.849  -1.271          0.360
+50%    0.397   -0.011   0.000          0.598
+max    1.000    2.785   1.933          0.960
+std    0.216    1.000   0.692          0.130
+
+==============================================================================
+10b. SUPERVISED DISCRETISATION of weekly_hours (tree cut-points for high stress)
+==============================================================================
+Cut points (hrs/week): [54.9 62.2 68.2]
+                count   mean
+hours_band                  
+(0.0, 54.85]      704  0.043
+(54.85, 62.25]    429  0.287
+(62.25, 68.25]    319  0.486
+(68.25, 200.0]    548  0.845
+
+PSS risk bands:
+ stress_band
+Low (0-13)          421
+Moderate (14-26)    808
+High (27-40)        771
+
+==============================================================================
+10c. CONCEPT HIERARCHY
+==============================================================================
+force   : 5 distinct
+rank    : 5 distinct
+posting : 6 distinct
+
+==============================================================================
+11. OLAP OPERATIONS (measure: mean PSS, n, % counselling)
+==============================================================================
+ROLL-UP posting -> all forces by rank:
+                    n  mean_pss  counsel_pct
+rank                                       
+Constable       1017      23.0          9.7
+DSP & above       87      23.4          8.0
+Head Constable   367      22.0          5.7
+Inspector        177      22.4          7.9
+SI/ASI           352      22.9         11.6
+
+DRILL-DOWN Border posting -> force x rank:
+                        n  mean_pss  counsel_pct
+force rank                                     
+BSF   Constable       14      33.0          0.0
+      DSP & above      1      33.0          0.0
+      Head Constable   3      26.7          0.0
+      Inspector        5      31.6         40.0
+      SI/ASI           7      30.4         28.6
+CISF  Constable       16      33.5          6.2
+      DSP & above      1      26.0          0.0
+      Head Constable   9      32.0          0.0
+
+SLICE posting = Traffic (by age group):
+              n  mean_pss  counsel_pct
+age_group                            
+<=30        59      22.5          8.5
+31-40      151      24.4          8.6
+41-50       75      23.6          4.0
+50+         10      21.7         10.0
+
+DICE force in {CRPF,BSF} & rank in {Constable, Head Constable} (by posting):
+                             n  mean_pss  counsel_pct
+posting                                             
+Border/Counter-insurgency  59      31.2         10.2
+Field/Law & Order          98      27.5         16.3
+Investigation/Cyber        30      21.9          6.7
+Office/Admin               58      13.2          6.9
+Traffic                    50      24.5         14.0
+Training/Others            36      11.1         19.4
+
+PIVOT posting x service group (mean PSS):
+ svc_group                  0-5 yrs  6-15 yrs  16+ yrs
+posting                                              
+Border/Counter-insurgency     30.8      31.8     32.5
+Field/Law & Order             25.3      26.2     27.1
+Investigation/Cyber           22.8      20.8     20.7
+Office/Admin                  12.7      13.2     13.4
+Traffic                       23.0      24.3     23.3
+Training/Others               13.8      11.3     13.3
+
+==============================================================================
+12. FIGURES
+==============================================================================
+[figure saved] D:\SIP project\DMV_Assignment\DMV_Assignment_KushagraDSA\topic2_uniformed_wellbeing\figures/fig1_distributions.png
+[figure saved] D:\SIP project\DMV_Assignment\DMV_Assignment_KushagraDSA\topic2_uniformed_wellbeing\figures/fig2_box_violin.png
+[figure saved] D:\SIP project\DMV_Assignment\DMV_Assignment_KushagraDSA\topic2_uniformed_wellbeing\figures/fig3_outliers_imputation.png
+[figure saved] D:\SIP project\DMV_Assignment\DMV_Assignment_KushagraDSA\topic2_uniformed_wellbeing\figures/fig4_correlation_chisq.png
+[figure saved] D:\SIP project\DMV_Assignment\DMV_Assignment_KushagraDSA\topic2_uniformed_wellbeing\figures/fig5_pca_kmeans_haar.png
+[figure saved] D:\SIP project\DMV_Assignment\DMV_Assignment_KushagraDSA\topic2_uniformed_wellbeing\figures/fig6_bands_olap.png
+[figure saved] D:\SIP project\DMV_Assignment\DMV_Assignment_KushagraDSA\topic2_uniformed_wellbeing\figures/fig7_dashboard.png
+
+SUMMARY: {'n': 2000, 'anova_F': 382.44740139436925, 'eta2': 0.4895343020812327, 'r_hours_stress': 0.7875408186341287, 'r_hours_sleep': -0.6207308091709665, 'chi2': 14.194103271445908, 'cramers_v': 0.08424400059186976, 'pc1': 0.6728619381414641, 'pc12': 0.7133937130504593, 'best_imputer': 'Regression', 'rf_auc': 0.904, 'lr_auc': 0.908, 'haar_kept': 8, 'sample_n': 401, 'cuts': [54.85000038146973, 62.25, 68.25], 'high_stress_pct': 38.550000000000004, 'counselling_pct': 9.1}

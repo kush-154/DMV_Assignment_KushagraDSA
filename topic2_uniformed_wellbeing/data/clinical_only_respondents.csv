@@ -1,0 +1,401 @@
+resp_id,force,rank,posting,gender,age,service_years,weekly_hours,sleep_hours,bmi,systolic_bp,pss1,pss2,pss3,pss4,pss5,pss6,pss7,pss8,pss9,pss10,pss_total,burnout,work_life_balance,coping,uses_counselling,chronic_condition
+UP-02001,State Police,Head Constable,Training/Others,,37.0,,,,22.2,111.0,,,,,,,,,,,,,,,0,1
+UP-02002,State Police,Head Constable,Field/Law & Order,,40.0,,,,25.1,114.0,,,,,,,,,,,,,,,0,0
+UP-02003,State Police,Constable,Field/Law & Order,,40.0,,,,27.4,121.0,,,,,,,,,,,,,,,0,1
+UP-02004,State Police,Head Constable,Field/Law & Order,,37.0,,,,24.7,117.0,,,,,,,,,,,,,,,0,0
+UP-02005,State Police,Head Constable,Office/Admin,,44.0,,,,21.5,121.0,,,,,,,,,,,,,,,0,0
+UP-02006,State Police,Head Constable,Traffic,,35.0,,,,26.0,109.0,,,,,,,,,,,,,,,1,0
+UP-02007,CRPF,DSP & above,Office/Admin,,43.0,,,,27.2,136.0,,,,,,,,,,,,,,,0,0
+UP-02008,State Police,Constable,Investigation/Cyber,,43.0,,,,26.4,118.0,,,,,,,,,,,,,,,0,0
+UP-02009,State Police,SI/ASI,Field/Law & Order,,36.0,,,,24.4,98.0,,,,,,,,,,,,,,,0,0
+UP-02010,BSF,Inspector,Traffic,,43.0,,,,22.7,124.0,,,,,,,,,,,,,,,0,0
+UP-02011,CRPF,Constable,Office/Admin,,25.0,,,,29.0,112.0,,,,,,,,,,,,,,,0,0
+UP-02012,BSF,Constable,Office/Admin,,21.0,,,,18.3,105.0,,,,,,,,,,,,,,,1,0
+UP-02013,CRPF,SI/ASI,Traffic,,59.0,,,,26.7,141.0,,,,,,,,,,,,,,,0,0
+UP-02014,BSF,Constable,Traffic,,22.0,,,,17.2,92.0,,,,,,,,,,,,,,,0,0
+UP-02015,State Police,Head Constable,Office/Admin,,38.0,,,,21.7,95.0,,,,,,,,,,,,,,,0,0
+UP-02016,ITBP/SSB,SI/ASI,Field/Law & Order,,31.0,,,,23.8,112.0,,,,,,,,,,,,,,,0,0
+UP-02017,State Police,Inspector,Office/Admin,,34.0,,,,22.8,123.0,,,,,,,,,,,,,,,0,0
+UP-02018,CRPF,Constable,Traffic,,36.0,,,,22.0,104.0,,,,,,,,,,,,,,,1,0
+UP-02019,CISF,Constable,Office/Admin,,24.0,,,,22.7,112.0,,,,,,,,,,,,,,,0,0
+UP-02020,State Police,Constable,Border/Counter-insurgency,,37.0,,,,27.0,111.0,,,,,,,,,,,,,,,0,0
+UP-02021,State Police,Head Constable,Border/Counter-insurgency,,40.0,,,,24.3,120.0,,,,,,,,,,,,,,,0,0
+UP-02022,State Police,Constable,Border/Counter-insurgency,,32.0,,,,20.5,110.0,,,,,,,,,,,,,,,0,0
+UP-02023,State Police,Constable,Field/Law & Order,,36.0,,,,24.9,124.0,,,,,,,,,,,,,,,0,0
+UP-02024,CRPF,Head Constable,Border/Counter-insurgency,,35.0,,,,20.2,96.0,,,,,,,,,,,,,,,0,0
+UP-02025,State Police,Head Constable,Field/Law & Order,,33.0,,,,20.7,118.0,,,,,,,,,,,,,,,1,0
+UP-02026,CISF,SI/ASI,Traffic,,31.0,,,,25.0,113.0,,,,,,,,,,,,,,,0,0
+UP-02027,State Police,Head Constable,Office/Admin,,31.0,,,,20.2,122.0,,,,,,,,,,,,,,,0,0
+UP-02028,State Police,Constable,Office/Admin,,44.0,,,,20.7,112.0,,,,,,,,,,,,,,,0,0
+UP-02029,ITBP/SSB,SI/ASI,Field/Law & Order,,33.0,,,,24.2,90.0,,,,,,,,,,,,,,,0,0
+UP-02030,State Police,Constable,Investigation/Cyber,,48.0,,,,28.8,117.0,,,,,,,,,,,,,,,0,0
+UP-02031,CRPF,Constable,Training/Others,,38.0,,,,23.8,104.0,,,,,,,,,,,,,,,0,0
+UP-02032,State Police,Constable,Border/Counter-insurgency,,30.0,,,,25.2,104.0,,,,,,,,,,,,,,,0,0
+UP-02033,State Police,SI/ASI,Field/Law & Order,,26.0,,,,24.0,115.0,,,,,,,,,,,,,,,0,0
+UP-02034,CRPF,Constable,Training/Others,,35.0,,,,18.5,96.0,,,,,,,,,,,,,,,0,0
+UP-02035,CRPF,Head Constable,Traffic,,42.0,,,,22.6,103.0,,,,,,,,,,,,,,,0,0
+UP-02036,CISF,SI/ASI,Training/Others,,48.0,,,,29.5,128.0,,,,,,,,,,,,,,,0,0
+UP-02037,State Police,Constable,Field/Law & Order,,44.0,,,,30.4,114.0,,,,,,,,,,,,,,,0,0
+UP-02038,ITBP/SSB,Head Constable,Office/Admin,,44.0,,,,26.2,120.0,,,,,,,,,,,,,,,1,1
+UP-02039,BSF,Constable,Traffic,,29.0,,,,21.2,123.0,,,,,,,,,,,,,,,0,0
+UP-02040,CRPF,Inspector,Traffic,,36.0,,,,28.6,131.0,,,,,,,,,,,,,,,0,0
+UP-02041,ITBP/SSB,Constable,Office/Admin,,44.0,,,,23.5,115.0,,,,,,,,,,,,,,,0,1
+UP-02042,BSF,Constable,Office/Admin,,40.0,,,,20.6,105.0,,,,,,,,,,,,,,,0,0
+UP-02043,State Police,SI/ASI,Field/Law & Order,,31.0,,,,16.6,107.0,,,,,,,,,,,,,,,0,1
+UP-02044,CISF,Inspector,Training/Others,,33.0,,,,29.3,124.0,,,,,,,,,,,,,,,0,0
+UP-02045,State Police,Head Constable,Field/Law & Order,,46.0,,,,21.9,117.0,,,,,,,,,,,,,,,0,0
+UP-02046,State Police,Constable,Office/Admin,,40.0,,,,28.4,116.0,,,,,,,,,,,,,,,0,0
+UP-02047,ITBP/SSB,SI/ASI,Office/Admin,,25.0,,,,22.6,118.0,,,,,,,,,,,,,,,1,0
+UP-02048,State Police,Constable,Investigation/Cyber,,33.0,,,,16.0,110.0,,,,,,,,,,,,,,,0,0
+UP-02049,CRPF,Inspector,Field/Law & Order,,38.0,,,,20.2,115.0,,,,,,,,,,,,,,,0,0
+UP-02050,State Police,Constable,Field/Law & Order,,40.0,,,,21.0,123.0,,,,,,,,,,,,,,,0,0
+UP-02051,CRPF,Constable,Field/Law & Order,,41.0,,,,22.9,121.0,,,,,,,,,,,,,,,0,0
+UP-02052,State Police,Head Constable,Field/Law & Order,,35.0,,,,23.1,102.0,,,,,,,,,,,,,,,0,0
+UP-02053,State Police,SI/ASI,Field/Law & Order,,21.0,,,,21.5,107.0,,,,,,,,,,,,,,,0,0
+UP-02054,BSF,Inspector,Traffic,,38.0,,,,27.2,120.0,,,,,,,,,,,,,,,1,0
+UP-02055,CRPF,Inspector,Office/Admin,,35.0,,,,26.3,117.0,,,,,,,,,,,,,,,0,0
+UP-02056,State Police,Constable,Office/Admin,,43.0,,,,25.3,123.0,,,,,,,,,,,,,,,0,0
+UP-02057,State Police,Constable,Training/Others,,55.0,,,,21.6,118.0,,,,,,,,,,,,,,,0,0
+UP-02058,CRPF,Constable,Investigation/Cyber,,40.0,,,,25.8,121.0,,,,,,,,,,,,,,,0,0
+UP-02059,ITBP/SSB,Constable,Office/Admin,,44.0,,,,22.7,111.0,,,,,,,,,,,,,,,1,0
+UP-02060,State Police,Constable,Training/Others,,44.0,,,,26.1,128.0,,,,,,,,,,,,,,,1,0
+UP-02061,CISF,Constable,Traffic,,40.0,,,,23.1,109.0,,,,,,,,,,,,,,,0,0
+UP-02062,State Police,Constable,Field/Law & Order,,21.0,,,,16.1,90.0,,,,,,,,,,,,,,,0,0
+UP-02063,State Police,Head Constable,Traffic,,42.0,,,,16.0,97.0,,,,,,,,,,,,,,,0,0
+UP-02064,State Police,SI/ASI,Field/Law & Order,,31.0,,,,24.5,119.0,,,,,,,,,,,,,,,1,0
+UP-02065,ITBP/SSB,Constable,Office/Admin,,36.0,,,,25.3,104.0,,,,,,,,,,,,,,,0,0
+UP-02066,BSF,Constable,Investigation/Cyber,,48.0,,,,25.5,137.0,,,,,,,,,,,,,,,0,0
+UP-02067,State Police,Head Constable,Border/Counter-insurgency,,43.0,,,,23.3,112.0,,,,,,,,,,,,,,,0,0
+UP-02068,State Police,Constable,Field/Law & Order,,28.0,,,,20.5,98.0,,,,,,,,,,,,,,,0,0
+UP-02069,State Police,Constable,Investigation/Cyber,,29.0,,,,24.7,117.0,,,,,,,,,,,,,,,0,0
+UP-02070,State Police,SI/ASI,Office/Admin,,34.0,,,,23.2,105.0,,,,,,,,,,,,,,,0,0
+UP-02071,State Police,Inspector,Investigation/Cyber,,30.0,,,,29.2,106.0,,,,,,,,,,,,,,,0,0
+UP-02072,CRPF,SI/ASI,Office/Admin,,27.0,,,,19.0,112.0,,,,,,,,,,,,,,,0,0
+UP-02073,CISF,Constable,Field/Law & Order,,37.0,,,,24.6,110.0,,,,,,,,,,,,,,,0,0
+UP-02074,ITBP/SSB,Constable,Border/Counter-insurgency,,34.0,,,,18.6,114.0,,,,,,,,,,,,,,,1,0
+UP-02075,State Police,Inspector,Traffic,,38.0,,,,23.9,120.0,,,,,,,,,,,,,,,0,1
+UP-02076,State Police,SI/ASI,Field/Law & Order,,55.0,,,,22.0,112.0,,,,,,,,,,,,,,,0,0
+UP-02077,State Police,SI/ASI,Field/Law & Order,,36.0,,,,22.5,133.0,,,,,,,,,,,,,,,0,0
+UP-02078,State Police,Constable,Office/Admin,,41.0,,,,23.9,120.0,,,,,,,,,,,,,,,0,0
+UP-02079,ITBP/SSB,Constable,Traffic,,57.0,,,,26.4,135.0,,,,,,,,,,,,,,,0,0
+UP-02080,State Police,SI/ASI,Field/Law & Order,,43.0,,,,22.7,108.0,,,,,,,,,,,,,,,0,0
+UP-02081,State Police,Inspector,Field/Law & Order,,31.0,,,,20.9,122.0,,,,,,,,,,,,,,,0,0
+UP-02082,State Police,SI/ASI,Office/Admin,,30.0,,,,19.9,115.0,,,,,,,,,,,,,,,0,0
+UP-02083,State Police,Constable,Field/Law & Order,,41.0,,,,23.9,90.0,,,,,,,,,,,,,,,0,0
+UP-02084,State Police,Head Constable,Training/Others,,33.0,,,,23.9,101.0,,,,,,,,,,,,,,,0,0
+UP-02085,State Police,SI/ASI,Field/Law & Order,,24.0,,,,22.3,102.0,,,,,,,,,,,,,,,0,0
+UP-02086,State Police,Head Constable,Training/Others,,40.0,,,,26.8,128.0,,,,,,,,,,,,,,,0,0
+UP-02087,CRPF,Head Constable,Border/Counter-insurgency,,32.0,,,,18.9,103.0,,,,,,,,,,,,,,,0,0
+UP-02088,ITBP/SSB,SI/ASI,Field/Law & Order,,30.0,,,,22.7,104.0,,,,,,,,,,,,,,,0,0
+UP-02089,State Police,Constable,Field/Law & Order,,33.0,,,,20.4,99.0,,,,,,,,,,,,,,,0,0
+UP-02090,State Police,Constable,Office/Admin,,45.0,,,,24.6,108.0,,,,,,,,,,,,,,,0,0
+UP-02091,CISF,Constable,Border/Counter-insurgency,,29.0,,,,23.9,131.0,,,,,,,,,,,,,,,0,0
+UP-02092,State Police,Head Constable,Field/Law & Order,,41.0,,,,23.1,119.0,,,,,,,,,,,,,,,0,0
+UP-02093,State Police,Constable,Investigation/Cyber,,38.0,,,,27.3,122.0,,,,,,,,,,,,,,,1,1
+UP-02094,BSF,SI/ASI,Office/Admin,,27.0,,,,20.2,101.0,,,,,,,,,,,,,,,0,0
+UP-02095,CISF,Head Constable,Office/Admin,,36.0,,,,20.8,104.0,,,,,,,,,,,,,,,0,0
+UP-02096,State Police,Head Constable,Field/Law & Order,,38.0,,,,24.3,113.0,,,,,,,,,,,,,,,0,0
+UP-02097,BSF,SI/ASI,Border/Counter-insurgency,,40.0,,,,20.7,121.0,,,,,,,,,,,,,,,0,0
+UP-02098,State Police,SI/ASI,Office/Admin,,27.0,,,,25.3,97.0,,,,,,,,,,,,,,,0,0
+UP-02099,State Police,Inspector,Investigation/Cyber,,37.0,,,,25.4,123.0,,,,,,,,,,,,,,,0,1
+UP-02100,State Police,Constable,Border/Counter-insurgency,,41.0,,,,21.1,117.0,,,,,,,,,,,,,,,0,0
+UP-02101,CRPF,Head Constable,Investigation/Cyber,,32.0,,,,20.5,103.0,,,,,,,,,,,,,,,0,0
+UP-02102,BSF,SI/ASI,Field/Law & Order,,29.0,,,,17.9,108.0,,,,,,,,,,,,,,,0,0
+UP-02103,ITBP/SSB,Constable,Field/Law & Order,,44.0,,,,24.2,116.0,,,,,,,,,,,,,,,1,0
+UP-02104,State Police,Constable,Field/Law & Order,,33.0,,,,26.4,124.0,,,,,,,,,,,,,,,0,1
+UP-02105,CISF,SI/ASI,Traffic,,21.0,,,,21.7,94.0,,,,,,,,,,,,,,,0,0
+UP-02106,State Police,Constable,Field/Law & Order,,38.0,,,,20.7,116.0,,,,,,,,,,,,,,,0,0
+UP-02107,BSF,SI/ASI,Border/Counter-insurgency,,21.0,,,,18.7,101.0,,,,,,,,,,,,,,,0,0
+UP-02108,BSF,Constable,Field/Law & Order,,43.0,,,,20.2,98.0,,,,,,,,,,,,,,,0,0
+UP-02109,State Police,Constable,Field/Law & Order,,45.0,,,,25.3,116.0,,,,,,,,,,,,,,,0,0
+UP-02110,CRPF,Constable,Border/Counter-insurgency,,38.0,,,,21.3,108.0,,,,,,,,,,,,,,,0,0
+UP-02111,State Police,SI/ASI,Field/Law & Order,,36.0,,,,26.0,129.0,,,,,,,,,,,,,,,0,0
+UP-02112,State Police,SI/ASI,Border/Counter-insurgency,,32.0,,,,23.2,121.0,,,,,,,,,,,,,,,0,0
+UP-02113,BSF,Constable,Investigation/Cyber,,37.0,,,,26.4,110.0,,,,,,,,,,,,,,,0,0
+UP-02114,ITBP/SSB,Head Constable,Traffic,,41.0,,,,23.7,124.0,,,,,,,,,,,,,,,0,0
+UP-02115,CRPF,Head Constable,Office/Admin,,35.0,,,,25.6,124.0,,,,,,,,,,,,,,,1,0
+UP-02116,State Police,Constable,Border/Counter-insurgency,,43.0,,,,22.4,95.0,,,,,,,,,,,,,,,0,0
+UP-02117,State Police,Constable,Border/Counter-insurgency,,34.0,,,,20.4,104.0,,,,,,,,,,,,,,,0,0
+UP-02118,State Police,DSP & above,Field/Law & Order,,48.0,,,,22.4,131.0,,,,,,,,,,,,,,,0,0
+UP-02119,State Police,Inspector,Field/Law & Order,,34.0,,,,22.0,102.0,,,,,,,,,,,,,,,0,0
+UP-02120,State Police,Inspector,Investigation/Cyber,,40.0,,,,18.3,101.0,,,,,,,,,,,,,,,0,0
+UP-02121,State Police,Constable,Field/Law & Order,,31.0,,,,17.4,119.0,,,,,,,,,,,,,,,0,0
+UP-02122,State Police,Constable,Office/Admin,,42.0,,,,21.9,113.0,,,,,,,,,,,,,,,0,0
+UP-02123,State Police,Inspector,Border/Counter-insurgency,,47.0,,,,28.1,121.0,,,,,,,,,,,,,,,0,1
+UP-02124,CRPF,Constable,Office/Admin,,34.0,,,,18.0,95.0,,,,,,,,,,,,,,,0,0
+UP-02125,CRPF,Head Constable,Field/Law & Order,,45.0,,,,23.7,119.0,,,,,,,,,,,,,,,0,0
+UP-02126,State Police,SI/ASI,Traffic,,38.0,,,,25.4,115.0,,,,,,,,,,,,,,,0,0
+UP-02127,State Police,Constable,Field/Law & Order,,36.0,,,,20.4,104.0,,,,,,,,,,,,,,,0,0
+UP-02128,State Police,Inspector,Field/Law & Order,,30.0,,,,27.1,115.0,,,,,,,,,,,,,,,0,0
+UP-02129,State Police,DSP & above,Border/Counter-insurgency,,37.0,,,,20.7,125.0,,,,,,,,,,,,,,,0,0
+UP-02130,State Police,SI/ASI,Field/Law & Order,,47.0,,,,22.5,111.0,,,,,,,,,,,,,,,0,0
+UP-02131,State Police,Constable,Traffic,,41.0,,,,24.1,106.0,,,,,,,,,,,,,,,0,1
+UP-02132,State Police,Constable,Traffic,,35.0,,,,20.2,109.0,,,,,,,,,,,,,,,0,0
+UP-02133,BSF,SI/ASI,Border/Counter-insurgency,,35.0,,,,21.2,114.0,,,,,,,,,,,,,,,0,0
+UP-02134,ITBP/SSB,Constable,Field/Law & Order,,37.0,,,,27.6,120.0,,,,,,,,,,,,,,,0,0
+UP-02135,State Police,Constable,Border/Counter-insurgency,,40.0,,,,23.6,119.0,,,,,,,,,,,,,,,0,0
+UP-02136,CISF,Constable,Field/Law & Order,,31.0,,,,19.2,102.0,,,,,,,,,,,,,,,0,0
+UP-02137,State Police,Constable,Border/Counter-insurgency,,41.0,,,,20.7,111.0,,,,,,,,,,,,,,,0,0
+UP-02138,State Police,Inspector,Traffic,,56.0,,,,25.9,127.0,,,,,,,,,,,,,,,0,0
+UP-02139,CRPF,Constable,Office/Admin,,37.0,,,,22.8,112.0,,,,,,,,,,,,,,,0,0
+UP-02140,State Police,Constable,Border/Counter-insurgency,,48.0,,,,24.6,113.0,,,,,,,,,,,,,,,0,0
+UP-02141,CRPF,SI/ASI,Field/Law & Order,,54.0,,,,23.1,120.0,,,,,,,,,,,,,,,0,0
+UP-02142,State Police,Constable,Training/Others,,48.0,,,,22.5,125.0,,,,,,,,,,,,,,,0,0
+UP-02143,State Police,Head Constable,Border/Counter-insurgency,,21.0,,,,16.7,103.0,,,,,,,,,,,,,,,1,0
+UP-02144,State Police,SI/ASI,Field/Law & Order,,40.0,,,,28.0,124.0,,,,,,,,,,,,,,,0,0
+UP-02145,State Police,Constable,Traffic,,37.0,,,,24.4,133.0,,,,,,,,,,,,,,,0,0
+UP-02146,State Police,Head Constable,Field/Law & Order,,41.0,,,,19.5,106.0,,,,,,,,,,,,,,,0,0
+UP-02147,State Police,Constable,Field/Law & Order,,30.0,,,,25.3,107.0,,,,,,,,,,,,,,,0,1
+UP-02148,State Police,SI/ASI,Border/Counter-insurgency,,38.0,,,,24.0,105.0,,,,,,,,,,,,,,,1,0
+UP-02149,CRPF,Constable,Border/Counter-insurgency,,25.0,,,,16.0,96.0,,,,,,,,,,,,,,,0,0
+UP-02150,BSF,Constable,Field/Law & Order,,38.0,,,,22.1,115.0,,,,,,,,,,,,,,,0,0
+UP-02151,State Police,Inspector,Border/Counter-insurgency,,38.0,,,,23.1,108.0,,,,,,,,,,,,,,,1,0
+UP-02152,BSF,Head Constable,Traffic,,40.0,,,,25.9,118.0,,,,,,,,,,,,,,,0,1
+UP-02153,State Police,Inspector,Border/Counter-insurgency,,52.0,,,,23.7,142.0,,,,,,,,,,,,,,,0,1
+UP-02154,BSF,Constable,Investigation/Cyber,,37.0,,,,26.0,112.0,,,,,,,,,,,,,,,0,0
+UP-02155,State Police,Constable,Office/Admin,,48.0,,,,33.6,134.0,,,,,,,,,,,,,,,0,0
+UP-02156,State Police,SI/ASI,Office/Admin,,38.0,,,,21.1,110.0,,,,,,,,,,,,,,,0,0
+UP-02157,CRPF,SI/ASI,Traffic,,42.0,,,,22.3,123.0,,,,,,,,,,,,,,,0,0
+UP-02158,CRPF,SI/ASI,Field/Law & Order,,29.0,,,,20.7,116.0,,,,,,,,,,,,,,,0,0
+UP-02159,CRPF,Inspector,Traffic,,37.0,,,,26.0,120.0,,,,,,,,,,,,,,,0,0
+UP-02160,State Police,SI/ASI,Field/Law & Order,,29.0,,,,22.5,105.0,,,,,,,,,,,,,,,0,0
+UP-02161,CRPF,Constable,Investigation/Cyber,,27.0,,,,18.3,101.0,,,,,,,,,,,,,,,0,0
+UP-02162,State Police,Constable,Field/Law & Order,,44.0,,,,24.8,132.0,,,,,,,,,,,,,,,0,0
+UP-02163,BSF,Constable,Traffic,,44.0,,,,27.0,109.0,,,,,,,,,,,,,,,0,0
+UP-02164,State Police,Constable,Traffic,,30.0,,,,21.0,109.0,,,,,,,,,,,,,,,0,0
+UP-02165,State Police,SI/ASI,Field/Law & Order,,40.0,,,,22.0,102.0,,,,,,,,,,,,,,,1,0
+UP-02166,State Police,Constable,Field/Law & Order,,30.0,,,,22.8,109.0,,,,,,,,,,,,,,,0,0
+UP-02167,State Police,SI/ASI,Field/Law & Order,,47.0,,,,21.2,139.0,,,,,,,,,,,,,,,0,0
+UP-02168,State Police,Constable,Traffic,,33.0,,,,24.9,90.0,,,,,,,,,,,,,,,0,0
+UP-02169,State Police,SI/ASI,Field/Law & Order,,31.0,,,,18.9,117.0,,,,,,,,,,,,,,,0,0
+UP-02170,State Police,Constable,Border/Counter-insurgency,,51.0,,,,24.4,122.0,,,,,,,,,,,,,,,1,0
+UP-02171,State Police,SI/ASI,Field/Law & Order,,35.0,,,,22.5,102.0,,,,,,,,,,,,,,,0,0
+UP-02172,CRPF,Head Constable,Field/Law & Order,,36.0,,,,22.2,112.0,,,,,,,,,,,,,,,0,0
+UP-02173,State Police,Constable,Field/Law & Order,,40.0,,,,22.2,118.0,,,,,,,,,,,,,,,1,0
+UP-02174,State Police,Constable,Office/Admin,,35.0,,,,29.8,126.0,,,,,,,,,,,,,,,0,0
+UP-02175,State Police,SI/ASI,Field/Law & Order,,34.0,,,,26.2,110.0,,,,,,,,,,,,,,,0,0
+UP-02176,CRPF,Constable,Border/Counter-insurgency,,23.0,,,,22.0,102.0,,,,,,,,,,,,,,,1,0
+UP-02177,State Police,Constable,Field/Law & Order,,38.0,,,,26.5,121.0,,,,,,,,,,,,,,,0,0
+UP-02178,State Police,Constable,Investigation/Cyber,,32.0,,,,20.0,108.0,,,,,,,,,,,,,,,0,0
+UP-02179,BSF,DSP & above,Office/Admin,,41.0,,,,20.9,126.0,,,,,,,,,,,,,,,0,1
+UP-02180,CRPF,Head Constable,Border/Counter-insurgency,,50.0,,,,25.8,124.0,,,,,,,,,,,,,,,0,0
+UP-02181,CISF,Constable,Field/Law & Order,,51.0,,,,24.3,132.0,,,,,,,,,,,,,,,0,1
+UP-02182,CRPF,Constable,Border/Counter-insurgency,,44.0,,,,19.0,107.0,,,,,,,,,,,,,,,0,0
+UP-02183,State Police,SI/ASI,Office/Admin,,49.0,,,,21.9,105.0,,,,,,,,,,,,,,,0,1
+UP-02184,State Police,Head Constable,Traffic,,30.0,,,,21.7,104.0,,,,,,,,,,,,,,,0,0
+UP-02185,State Police,SI/ASI,Field/Law & Order,,46.0,,,,22.6,126.0,,,,,,,,,,,,,,,0,0
+UP-02186,State Police,Constable,Field/Law & Order,,51.0,,,,21.5,115.0,,,,,,,,,,,,,,,0,0
+UP-02187,State Police,SI/ASI,Office/Admin,,36.0,,,,20.2,124.0,,,,,,,,,,,,,,,0,0
+UP-02188,State Police,Constable,Traffic,,34.0,,,,26.6,108.0,,,,,,,,,,,,,,,0,0
+UP-02189,BSF,Constable,Office/Admin,,37.0,,,,25.5,122.0,,,,,,,,,,,,,,,0,0
+UP-02190,CRPF,Constable,Traffic,,40.0,,,,24.4,122.0,,,,,,,,,,,,,,,0,0
+UP-02191,State Police,Constable,Office/Admin,,41.0,,,,25.2,98.0,,,,,,,,,,,,,,,0,0
+UP-02192,CRPF,Constable,Traffic,,32.0,,,,27.2,136.0,,,,,,,,,,,,,,,0,0
+UP-02193,CISF,Constable,Border/Counter-insurgency,,39.0,,,,19.3,112.0,,,,,,,,,,,,,,,0,0
+UP-02194,State Police,Head Constable,Investigation/Cyber,,40.0,,,,18.2,98.0,,,,,,,,,,,,,,,0,0
+UP-02195,State Police,Inspector,Field/Law & Order,,44.0,,,,29.3,125.0,,,,,,,,,,,,,,,0,0
+UP-02196,State Police,Head Constable,Border/Counter-insurgency,,21.0,,,,18.4,97.0,,,,,,,,,,,,,,,0,0
+UP-02197,State Police,Head Constable,Training/Others,,41.0,,,,25.2,99.0,,,,,,,,,,,,,,,0,0
+UP-02198,State Police,Constable,Investigation/Cyber,,26.0,,,,28.0,111.0,,,,,,,,,,,,,,,0,0
+UP-02199,State Police,Constable,Office/Admin,,37.0,,,,21.6,110.0,,,,,,,,,,,,,,,0,0
+UP-02200,ITBP/SSB,SI/ASI,Investigation/Cyber,,46.0,,,,19.8,113.0,,,,,,,,,,,,,,,0,1
+UP-02201,CRPF,Inspector,Office/Admin,,55.0,,,,31.3,148.0,,,,,,,,,,,,,,,1,1
+UP-02202,CRPF,SI/ASI,Field/Law & Order,,38.0,,,,27.1,130.0,,,,,,,,,,,,,,,0,0
+UP-02203,ITBP/SSB,SI/ASI,Field/Law & Order,,21.0,,,,21.1,96.0,,,,,,,,,,,,,,,0,0
+UP-02204,ITBP/SSB,SI/ASI,Border/Counter-insurgency,,36.0,,,,23.2,116.0,,,,,,,,,,,,,,,0,0
+UP-02205,State Police,Head Constable,Border/Counter-insurgency,,40.0,,,,20.5,111.0,,,,,,,,,,,,,,,0,0
+UP-02206,State Police,Constable,Field/Law & Order,,38.0,,,,17.9,120.0,,,,,,,,,,,,,,,0,0
+UP-02207,State Police,DSP & above,Field/Law & Order,,54.0,,,,26.8,141.0,,,,,,,,,,,,,,,0,0
+UP-02208,State Police,Constable,Investigation/Cyber,,35.0,,,,22.1,104.0,,,,,,,,,,,,,,,0,0
+UP-02209,State Police,SI/ASI,Border/Counter-insurgency,,29.0,,,,23.8,112.0,,,,,,,,,,,,,,,0,0
+UP-02210,State Police,Constable,Field/Law & Order,,39.0,,,,31.0,115.0,,,,,,,,,,,,,,,0,0
+UP-02211,State Police,SI/ASI,Field/Law & Order,,37.0,,,,19.6,126.0,,,,,,,,,,,,,,,0,0
+UP-02212,State Police,Constable,Field/Law & Order,,34.0,,,,20.9,95.0,,,,,,,,,,,,,,,0,0
+UP-02213,State Police,Head Constable,Border/Counter-insurgency,,31.0,,,,23.5,119.0,,,,,,,,,,,,,,,0,0
+UP-02214,State Police,Constable,Field/Law & Order,,37.0,,,,16.0,96.0,,,,,,,,,,,,,,,0,0
+UP-02215,State Police,Head Constable,Traffic,,28.0,,,,23.9,110.0,,,,,,,,,,,,,,,0,0
+UP-02216,State Police,Constable,Field/Law & Order,,32.0,,,,23.0,117.0,,,,,,,,,,,,,,,0,0
+UP-02217,ITBP/SSB,Constable,Field/Law & Order,,37.0,,,,24.1,106.0,,,,,,,,,,,,,,,0,0
+UP-02218,ITBP/SSB,Constable,Field/Law & Order,,35.0,,,,28.2,123.0,,,,,,,,,,,,,,,1,0
+UP-02219,State Police,Head Constable,Border/Counter-insurgency,,46.0,,,,29.6,113.0,,,,,,,,,,,,,,,0,0
+UP-02220,CRPF,Constable,Traffic,,43.0,,,,21.6,108.0,,,,,,,,,,,,,,,0,1
+UP-02221,State Police,Constable,Field/Law & Order,,27.0,,,,18.1,99.0,,,,,,,,,,,,,,,1,0
+UP-02222,State Police,SI/ASI,Traffic,,30.0,,,,24.1,96.0,,,,,,,,,,,,,,,0,0
+UP-02223,CRPF,SI/ASI,Field/Law & Order,,32.0,,,,27.5,105.0,,,,,,,,,,,,,,,0,0
+UP-02224,State Police,Constable,Traffic,,43.0,,,,22.5,144.0,,,,,,,,,,,,,,,0,0
+UP-02225,BSF,Constable,Training/Others,,31.0,,,,22.1,91.0,,,,,,,,,,,,,,,0,0
+UP-02226,CRPF,Inspector,Training/Others,,41.0,,,,25.5,129.0,,,,,,,,,,,,,,,0,0
+UP-02227,State Police,Head Constable,Field/Law & Order,,37.0,,,,25.2,125.0,,,,,,,,,,,,,,,0,0
+UP-02228,CRPF,Constable,Border/Counter-insurgency,,23.0,,,,16.0,90.0,,,,,,,,,,,,,,,0,0
+UP-02229,State Police,Constable,Traffic,,28.0,,,,23.5,114.0,,,,,,,,,,,,,,,0,0
+UP-02230,CISF,Inspector,Traffic,,28.0,,,,22.5,101.0,,,,,,,,,,,,,,,0,0
+UP-02231,ITBP/SSB,Constable,Office/Admin,,30.0,,,,26.0,110.0,,,,,,,,,,,,,,,0,0
+UP-02232,State Police,Constable,Border/Counter-insurgency,,43.0,,,,22.3,115.0,,,,,,,,,,,,,,,0,0
+UP-02233,CRPF,Constable,Investigation/Cyber,,40.0,,,,30.9,119.0,,,,,,,,,,,,,,,0,0
+UP-02234,State Police,Constable,Office/Admin,,33.0,,,,25.0,127.0,,,,,,,,,,,,,,,0,1
+UP-02235,State Police,SI/ASI,Border/Counter-insurgency,,35.0,,,,23.7,127.0,,,,,,,,,,,,,,,0,0
+UP-02236,State Police,Constable,Investigation/Cyber,,44.0,,,,24.6,99.0,,,,,,,,,,,,,,,1,0
+UP-02237,CRPF,Head Constable,Traffic,,37.0,,,,20.0,111.0,,,,,,,,,,,,,,,0,0
+UP-02238,BSF,Inspector,Investigation/Cyber,,23.0,,,,23.7,94.0,,,,,,,,,,,,,,,0,0
+UP-02239,State Police,Head Constable,Office/Admin,,35.0,,,,17.6,110.0,,,,,,,,,,,,,,,0,0
+UP-02240,ITBP/SSB,SI/ASI,Office/Admin,,42.0,,,,24.3,121.0,,,,,,,,,,,,,,,0,1
+UP-02241,CRPF,DSP & above,Investigation/Cyber,,24.0,,,,22.9,141.0,,,,,,,,,,,,,,,1,0
+UP-02242,CRPF,Inspector,Office/Admin,,34.0,,,,22.5,98.0,,,,,,,,,,,,,,,0,0
+UP-02243,State Police,Head Constable,Investigation/Cyber,,38.0,,,,25.4,105.0,,,,,,,,,,,,,,,0,0
+UP-02244,State Police,Inspector,Border/Counter-insurgency,,38.0,,,,22.2,105.0,,,,,,,,,,,,,,,0,0
+UP-02245,BSF,SI/ASI,Office/Admin,,29.0,,,,21.2,131.0,,,,,,,,,,,,,,,0,0
+UP-02246,CISF,Constable,Field/Law & Order,,36.0,,,,18.8,109.0,,,,,,,,,,,,,,,0,0
+UP-02247,BSF,SI/ASI,Border/Counter-insurgency,,28.0,,,,21.0,116.0,,,,,,,,,,,,,,,0,0
+UP-02248,BSF,Constable,Investigation/Cyber,,22.0,,,,16.0,101.0,,,,,,,,,,,,,,,0,0
+UP-02249,CISF,Head Constable,Office/Admin,,28.0,,,,19.0,109.0,,,,,,,,,,,,,,,0,0
+UP-02250,State Police,Constable,Investigation/Cyber,,41.0,,,,20.4,101.0,,,,,,,,,,,,,,,0,0
+UP-02251,State Police,SI/ASI,Office/Admin,,39.0,,,,24.2,126.0,,,,,,,,,,,,,,,0,0
+UP-02252,State Police,Constable,Traffic,,34.0,,,,25.5,116.0,,,,,,,,,,,,,,,0,0
+UP-02253,State Police,Constable,Border/Counter-insurgency,,55.0,,,,21.0,117.0,,,,,,,,,,,,,,,0,0
+UP-02254,ITBP/SSB,SI/ASI,Field/Law & Order,,39.0,,,,25.7,111.0,,,,,,,,,,,,,,,0,0
+UP-02255,CISF,Constable,Office/Admin,,40.0,,,,22.0,117.0,,,,,,,,,,,,,,,0,0
+UP-02256,State Police,Constable,Border/Counter-insurgency,,46.0,,,,26.5,125.0,,,,,,,,,,,,,,,0,0
+UP-02257,State Police,Constable,Traffic,,33.0,,,,25.3,99.0,,,,,,,,,,,,,,,0,0
+UP-02258,BSF,Constable,Traffic,,33.0,,,,20.6,102.0,,,,,,,,,,,,,,,0,0
+UP-02259,State Police,Constable,Field/Law & Order,,35.0,,,,22.6,127.0,,,,,,,,,,,,,,,0,0
+UP-02260,State Police,Constable,Training/Others,,35.0,,,,20.5,104.0,,,,,,,,,,,,,,,0,0
+UP-02261,State Police,Constable,Office/Admin,,22.0,,,,22.6,102.0,,,,,,,,,,,,,,,0,0
+UP-02262,CRPF,Head Constable,Office/Admin,,26.0,,,,20.5,99.0,,,,,,,,,,,,,,,0,0
+UP-02263,State Police,SI/ASI,Traffic,,24.0,,,,18.5,90.0,,,,,,,,,,,,,,,0,0
+UP-02264,CRPF,Constable,Investigation/Cyber,,31.0,,,,24.5,106.0,,,,,,,,,,,,,,,0,0
+UP-02265,CRPF,SI/ASI,Traffic,,37.0,,,,23.4,99.0,,,,,,,,,,,,,,,1,0
+UP-02266,State Police,SI/ASI,Field/Law & Order,,40.0,,,,24.1,118.0,,,,,,,,,,,,,,,0,0
+UP-02267,BSF,Constable,Border/Counter-insurgency,,41.0,,,,23.7,123.0,,,,,,,,,,,,,,,0,0
+UP-02268,CRPF,Constable,Traffic,,21.0,,,,21.1,101.0,,,,,,,,,,,,,,,0,0
+UP-02269,State Police,Constable,Field/Law & Order,,42.0,,,,27.1,114.0,,,,,,,,,,,,,,,0,0
+UP-02270,ITBP/SSB,SI/ASI,Office/Admin,,24.0,,,,18.4,94.0,,,,,,,,,,,,,,,0,0
+UP-02271,State Police,SI/ASI,Investigation/Cyber,,21.0,,,,26.3,91.0,,,,,,,,,,,,,,,1,0
+UP-02272,State Police,Head Constable,Traffic,,48.0,,,,20.7,111.0,,,,,,,,,,,,,,,0,1
+UP-02273,State Police,Head Constable,Field/Law & Order,,42.0,,,,23.1,133.0,,,,,,,,,,,,,,,0,0
+UP-02274,BSF,Constable,Field/Law & Order,,37.0,,,,25.3,119.0,,,,,,,,,,,,,,,1,0
+UP-02275,CRPF,Constable,Office/Admin,,38.0,,,,24.8,120.0,,,,,,,,,,,,,,,0,0
+UP-02276,State Police,SI/ASI,Office/Admin,,41.0,,,,27.6,121.0,,,,,,,,,,,,,,,0,0
+UP-02277,State Police,Constable,Training/Others,,29.0,,,,20.3,100.0,,,,,,,,,,,,,,,0,0
+UP-02278,ITBP/SSB,Constable,Office/Admin,,24.0,,,,16.0,95.0,,,,,,,,,,,,,,,0,0
+UP-02279,State Police,Constable,Field/Law & Order,,37.0,,,,19.8,94.0,,,,,,,,,,,,,,,0,1
+UP-02280,State Police,SI/ASI,Field/Law & Order,,40.0,,,,31.6,127.0,,,,,,,,,,,,,,,0,0
+UP-02281,State Police,Head Constable,Investigation/Cyber,,38.0,,,,16.6,104.0,,,,,,,,,,,,,,,0,0
+UP-02282,CRPF,Constable,Field/Law & Order,,40.0,,,,16.5,127.0,,,,,,,,,,,,,,,0,1
+UP-02283,State Police,Constable,Field/Law & Order,,38.0,,,,31.2,118.0,,,,,,,,,,,,,,,0,0
+UP-02284,CRPF,SI/ASI,Office/Admin,,33.0,,,,20.2,109.0,,,,,,,,,,,,,,,0,0
+UP-02285,State Police,Head Constable,Investigation/Cyber,,42.0,,,,23.6,126.0,,,,,,,,,,,,,,,0,0
+UP-02286,ITBP/SSB,Constable,Field/Law & Order,,48.0,,,,22.8,121.0,,,,,,,,,,,,,,,0,0
+UP-02287,State Police,Constable,Training/Others,,21.0,,,,18.1,94.0,,,,,,,,,,,,,,,0,0
+UP-02288,State Police,DSP & above,Field/Law & Order,,36.0,,,,20.0,107.0,,,,,,,,,,,,,,,0,0
+UP-02289,State Police,Constable,Investigation/Cyber,,33.0,,,,21.7,107.0,,,,,,,,,,,,,,,0,0
+UP-02290,CRPF,Constable,Field/Law & Order,,44.0,,,,27.0,107.0,,,,,,,,,,,,,,,1,0
+UP-02291,CRPF,Head Constable,Office/Admin,,40.0,,,,23.9,113.0,,,,,,,,,,,,,,,1,0
+UP-02292,BSF,Constable,Office/Admin,,41.0,,,,19.8,103.0,,,,,,,,,,,,,,,0,0
+UP-02293,State Police,Head Constable,Border/Counter-insurgency,,45.0,,,,18.7,119.0,,,,,,,,,,,,,,,0,0
+UP-02294,CRPF,Constable,Field/Law & Order,,28.0,,,,27.4,108.0,,,,,,,,,,,,,,,0,0
+UP-02295,State Police,Constable,Field/Law & Order,,35.0,,,,19.9,90.0,,,,,,,,,,,,,,,0,0
+UP-02296,CRPF,Head Constable,Office/Admin,,29.0,,,,19.5,104.0,,,,,,,,,,,,,,,0,1
+UP-02297,State Police,Head Constable,Office/Admin,,38.0,,,,22.1,122.0,,,,,,,,,,,,,,,1,0
+UP-02298,State Police,Inspector,Traffic,,41.0,,,,23.6,122.0,,,,,,,,,,,,,,,0,0
+UP-02299,BSF,Constable,Field/Law & Order,,38.0,,,,17.3,90.0,,,,,,,,,,,,,,,0,0
+UP-02300,BSF,Constable,Office/Admin,,37.0,,,,20.8,115.0,,,,,,,,,,,,,,,0,0
+UP-02301,CISF,Constable,Field/Law & Order,,21.0,,,,21.7,111.0,,,,,,,,,,,,,,,0,0
+UP-02302,State Police,Constable,Border/Counter-insurgency,,36.0,,,,22.9,114.0,,,,,,,,,,,,,,,0,1
+UP-02303,State Police,Head Constable,Field/Law & Order,,35.0,,,,23.3,109.0,,,,,,,,,,,,,,,0,0
+UP-02304,State Police,DSP & above,Field/Law & Order,,59.0,,,,25.0,137.0,,,,,,,,,,,,,,,0,0
+UP-02305,CRPF,SI/ASI,Field/Law & Order,,49.0,,,,24.8,123.0,,,,,,,,,,,,,,,0,0
+UP-02306,CRPF,Constable,Investigation/Cyber,,36.0,,,,24.7,110.0,,,,,,,,,,,,,,,0,0
+UP-02307,State Police,SI/ASI,Office/Admin,,52.0,,,,22.3,133.0,,,,,,,,,,,,,,,0,0
+UP-02308,ITBP/SSB,Constable,Office/Admin,,40.0,,,,19.1,105.0,,,,,,,,,,,,,,,0,0
+UP-02309,State Police,SI/ASI,Border/Counter-insurgency,,46.0,,,,23.2,117.0,,,,,,,,,,,,,,,0,0
+UP-02310,State Police,SI/ASI,Field/Law & Order,,33.0,,,,21.3,112.0,,,,,,,,,,,,,,,1,0
+UP-02311,BSF,Constable,Traffic,,37.0,,,,23.1,106.0,,,,,,,,,,,,,,,0,0
+UP-02312,CRPF,Constable,Investigation/Cyber,,50.0,,,,25.6,120.0,,,,,,,,,,,,,,,0,0
+UP-02313,State Police,Head Constable,Office/Admin,,30.0,,,,27.4,109.0,,,,,,,,,,,,,,,0,0
+UP-02314,State Police,Constable,Field/Law & Order,,50.0,,,,25.9,122.0,,,,,,,,,,,,,,,0,0
+UP-02315,CISF,SI/ASI,Investigation/Cyber,,47.0,,,,22.5,121.0,,,,,,,,,,,,,,,0,0
+UP-02316,State Police,Constable,Border/Counter-insurgency,,30.0,,,,22.7,98.0,,,,,,,,,,,,,,,0,0
+UP-02317,State Police,SI/ASI,Traffic,,29.0,,,,25.4,95.0,,,,,,,,,,,,,,,0,0
+UP-02318,ITBP/SSB,DSP & above,Field/Law & Order,,41.0,,,,23.5,109.0,,,,,,,,,,,,,,,1,0
+UP-02319,ITBP/SSB,Constable,Field/Law & Order,,38.0,,,,24.1,117.0,,,,,,,,,,,,,,,0,0
+UP-02320,BSF,Constable,Traffic,,32.0,,,,24.9,104.0,,,,,,,,,,,,,,,1,0
+UP-02321,CRPF,Head Constable,Border/Counter-insurgency,,39.0,,,,22.8,110.0,,,,,,,,,,,,,,,1,0
+UP-02322,ITBP/SSB,SI/ASI,Field/Law & Order,,37.0,,,,19.1,119.0,,,,,,,,,,,,,,,0,0
+UP-02323,State Police,Constable,Border/Counter-insurgency,,31.0,,,,25.4,109.0,,,,,,,,,,,,,,,0,0
+UP-02324,State Police,SI/ASI,Investigation/Cyber,,36.0,,,,23.8,123.0,,,,,,,,,,,,,,,0,0
+UP-02325,ITBP/SSB,Constable,Field/Law & Order,,35.0,,,,23.0,109.0,,,,,,,,,,,,,,,1,0
+UP-02326,CRPF,Head Constable,Office/Admin,,21.0,,,,20.1,103.0,,,,,,,,,,,,,,,0,0
+UP-02327,State Police,Constable,Field/Law & Order,,34.0,,,,22.4,100.0,,,,,,,,,,,,,,,0,0
+UP-02328,State Police,DSP & above,Field/Law & Order,,46.0,,,,22.2,114.0,,,,,,,,,,,,,,,0,0
+UP-02329,CRPF,SI/ASI,Field/Law & Order,,36.0,,,,28.2,114.0,,,,,,,,,,,,,,,0,0
+UP-02330,ITBP/SSB,Constable,Field/Law & Order,,45.0,,,,21.3,120.0,,,,,,,,,,,,,,,1,0
+UP-02331,State Police,SI/ASI,Office/Admin,,38.0,,,,16.0,115.0,,,,,,,,,,,,,,,0,1
+UP-02332,State Police,Constable,Border/Counter-insurgency,,38.0,,,,24.9,117.0,,,,,,,,,,,,,,,0,0
+UP-02333,CRPF,Constable,Training/Others,,40.0,,,,26.3,118.0,,,,,,,,,,,,,,,0,0
+UP-02334,State Police,Constable,Field/Law & Order,,48.0,,,,23.8,117.0,,,,,,,,,,,,,,,0,0
+UP-02335,State Police,Head Constable,Investigation/Cyber,,48.0,,,,27.9,138.0,,,,,,,,,,,,,,,0,0
+UP-02336,BSF,Head Constable,Border/Counter-insurgency,,40.0,,,,23.4,106.0,,,,,,,,,,,,,,,0,0
+UP-02337,BSF,Head Constable,Office/Admin,,37.0,,,,22.3,109.0,,,,,,,,,,,,,,,0,0
+UP-02338,BSF,Constable,Office/Admin,,44.0,,,,20.2,124.0,,,,,,,,,,,,,,,0,0
+UP-02339,BSF,Head Constable,Office/Admin,,44.0,,,,23.7,135.0,,,,,,,,,,,,,,,0,0
+UP-02340,CISF,Constable,Investigation/Cyber,,42.0,,,,26.5,125.0,,,,,,,,,,,,,,,0,0
+UP-02341,State Police,SI/ASI,Field/Law & Order,,50.0,,,,27.6,113.0,,,,,,,,,,,,,,,0,0
+UP-02342,State Police,Constable,Traffic,,33.0,,,,25.2,106.0,,,,,,,,,,,,,,,1,0
+UP-02343,State Police,Constable,Investigation/Cyber,,37.0,,,,27.8,101.0,,,,,,,,,,,,,,,0,0
+UP-02344,ITBP/SSB,SI/ASI,Border/Counter-insurgency,,29.0,,,,21.1,106.0,,,,,,,,,,,,,,,0,0
+UP-02345,BSF,Inspector,Office/Admin,,30.0,,,,23.0,110.0,,,,,,,,,,,,,,,1,0
+UP-02346,State Police,Constable,Training/Others,,23.0,,,,21.1,103.0,,,,,,,,,,,,,,,0,0
+UP-02347,State Police,Head Constable,Border/Counter-insurgency,,32.0,,,,22.5,109.0,,,,,,,,,,,,,,,0,0
+UP-02348,State Police,Head Constable,Training/Others,,33.0,,,,26.4,131.0,,,,,,,,,,,,,,,0,0
+UP-02349,CRPF,Head Constable,Investigation/Cyber,,44.0,,,,27.1,116.0,,,,,,,,,,,,,,,0,0
+UP-02350,State Police,Head Constable,Border/Counter-insurgency,,38.0,,,,22.9,116.0,,,,,,,,,,,,,,,0,0
+UP-02351,State Police,Constable,Field/Law & Order,,48.0,,,,24.1,112.0,,,,,,,,,,,,,,,0,0
+UP-02352,State Police,Head Constable,Traffic,,37.0,,,,20.5,116.0,,,,,,,,,,,,,,,0,0
+UP-02353,State Police,Constable,Office/Admin,,39.0,,,,23.7,108.0,,,,,,,,,,,,,,,0,0
+UP-02354,CISF,Head Constable,Office/Admin,,44.0,,,,17.6,94.0,,,,,,,,,,,,,,,0,0
+UP-02355,ITBP/SSB,Constable,Field/Law & Order,,40.0,,,,20.3,126.0,,,,,,,,,,,,,,,1,0
+UP-02356,State Police,SI/ASI,Traffic,,29.0,,,,19.9,103.0,,,,,,,,,,,,,,,0,0
+UP-02357,State Police,Constable,Border/Counter-insurgency,,34.0,,,,23.0,107.0,,,,,,,,,,,,,,,0,0
+UP-02358,BSF,SI/ASI,Office/Admin,,25.0,,,,19.5,112.0,,,,,,,,,,,,,,,0,0
+UP-02359,State Police,Constable,Border/Counter-insurgency,,47.0,,,,24.3,130.0,,,,,,,,,,,,,,,0,0
+UP-02360,State Police,DSP & above,Office/Admin,,37.0,,,,29.1,120.0,,,,,,,,,,,,,,,0,1
+UP-02361,CISF,Constable,Border/Counter-insurgency,,51.0,,,,27.3,133.0,,,,,,,,,,,,,,,0,0
+UP-02362,State Police,SI/ASI,Office/Admin,,25.0,,,,17.9,98.0,,,,,,,,,,,,,,,0,0
+UP-02363,State Police,Constable,Office/Admin,,32.0,,,,22.1,104.0,,,,,,,,,,,,,,,1,0
+UP-02364,State Police,DSP & above,Office/Admin,,34.0,,,,21.2,120.0,,,,,,,,,,,,,,,0,0
+UP-02365,State Police,Constable,Field/Law & Order,,32.0,,,,20.8,120.0,,,,,,,,,,,,,,,0,1
+UP-02366,State Police,Constable,Field/Law & Order,,21.0,,,,19.1,111.0,,,,,,,,,,,,,,,0,0
+UP-02367,State Police,Constable,Field/Law & Order,,34.0,,,,21.3,104.0,,,,,,,,,,,,,,,0,0
+UP-02368,CRPF,SI/ASI,Traffic,,26.0,,,,25.1,108.0,,,,,,,,,,,,,,,0,0
+UP-02369,CRPF,Constable,Field/Law & Order,,43.0,,,,20.0,102.0,,,,,,,,,,,,,,,1,0
+UP-02370,State Police,Constable,Field/Law & Order,,35.0,,,,18.8,102.0,,,,,,,,,,,,,,,0,0
+UP-02371,BSF,Constable,Border/Counter-insurgency,,39.0,,,,26.2,115.0,,,,,,,,,,,,,,,0,0
+UP-02372,BSF,SI/ASI,Traffic,,40.0,,,,19.2,114.0,,,,,,,,,,,,,,,1,0
+UP-02373,BSF,Head Constable,Border/Counter-insurgency,,21.0,,,,23.7,103.0,,,,,,,,,,,,,,,0,0
+UP-02374,State Police,Constable,Field/Law & Order,,43.0,,,,23.0,127.0,,,,,,,,,,,,,,,0,0
+UP-02375,CRPF,SI/ASI,Border/Counter-insurgency,,41.0,,,,23.0,99.0,,,,,,,,,,,,,,,0,0
+UP-02376,State Police,SI/ASI,Border/Counter-insurgency,,33.0,,,,18.8,101.0,,,,,,,,,,,,,,,0,0
+UP-02377,State Police,Constable,Office/Admin,,27.0,,,,24.1,105.0,,,,,,,,,,,,,,,0,0
+UP-02378,State Police,Constable,Field/Law & Order,,38.0,,,,18.7,107.0,,,,,,,,,,,,,,,0,0
+UP-02379,CRPF,Constable,Traffic,,35.0,,,,19.8,100.0,,,,,,,,,,,,,,,0,0
+UP-02380,CRPF,Constable,Field/Law & Order,,27.0,,,,16.4,94.0,,,,,,,,,,,,,,,1,0
+UP-02381,State Police,Head Constable,Investigation/Cyber,,24.0,,,,19.8,96.0,,,,,,,,,,,,,,,0,0
+UP-02382,CRPF,Constable,Border/Counter-insurgency,,36.0,,,,26.7,119.0,,,,,,,,,,,,,,,0,0
+UP-02383,CRPF,Head Constable,Investigation/Cyber,,44.0,,,,23.1,98.0,,,,,,,,,,,,,,,0,0
+UP-02384,BSF,Inspector,Traffic,,36.0,,,,17.1,112.0,,,,,,,,,,,,,,,0,0
+UP-02385,ITBP/SSB,Constable,Traffic,,34.0,,,,24.0,105.0,,,,,,,,,,,,,,,0,0
+UP-02386,ITBP/SSB,Constable,Traffic,,37.0,,,,23.0,121.0,,,,,,,,,,,,,,,0,0
+UP-02387,State Police,Constable,Field/Law & Order,,50.0,,,,28.5,108.0,,,,,,,,,,,,,,,0,0
+UP-02388,ITBP/SSB,Constable,Field/Law & Order,,36.0,,,,21.6,91.0,,,,,,,,,,,,,,,1,0
+UP-02389,CRPF,Constable,Office/Admin,,37.0,,,,26.4,117.0,,,,,,,,,,,,,,,0,0
+UP-02390,State Police,SI/ASI,Office/Admin,,39.0,,,,22.4,121.0,,,,,,,,,,,,,,,0,0
+UP-02391,CISF,Head Constable,Border/Counter-insurgency,,42.0,,,,20.7,101.0,,,,,,,,,,,,,,,1,0
+UP-02392,CRPF,SI/ASI,Field/Law & Order,,46.0,,,,23.6,123.0,,,,,,,,,,,,,,,0,1
+UP-02393,State Police,Constable,Border/Counter-insurgency,,34.0,,,,19.9,114.0,,,,,,,,,,,,,,,0,0
+UP-02394,State Police,Constable,Field/Law & Order,,50.0,,,,24.2,117.0,,,,,,,,,,,,,,,0,0
+UP-02395,State Police,Constable,Field/Law & Order,,28.0,,,,20.5,104.0,,,,,,,,,,,,,,,0,0
+UP-02396,CISF,Head Constable,Traffic,,30.0,,,,21.0,125.0,,,,,,,,,,,,,,,0,0
+UP-02397,State Police,SI/ASI,Field/Law & Order,,38.0,,,,22.2,97.0,,,,,,,,,,,,,,,0,1
+UP-02398,ITBP/SSB,Inspector,Training/Others,,40.0,,,,26.0,117.0,,,,,,,,,,,,,,,0,0
+UP-02399,State Police,Head Constable,Office/Admin,,35.0,,,,22.1,100.0,,,,,,,,,,,,,,,0,0
+UP-02400,ITBP/SSB,Constable,Field/Law & Order,,57.0,,,,23.5,117.0,,,,,,,,,,,,,,,0,0
