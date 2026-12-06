@@ -1,5 +1,5 @@
 # DMV Mandatory Assignments - Kushagra Agrawal (Roll No. 12413032)
-Data Analytics & Visualization, IIIT Sonepat - Unit 13 (Hardcopy & GitHub Submission)
+Data Analytics & Visualization, IIIT Sonepat 
 
 | Assignment | Theme / Topic | Script |
 |---|---|---|
